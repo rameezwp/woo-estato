@@ -1,0 +1,519 @@
+# Copyright (C) WebCodingPlace
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Woo Estato 1.2\n"
+"POT-Creation-Date: 2026-12-24T15:00:00+05:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: woo-estato\n"
+
+#: templates/settings.php:6
+#: templates/settings.php:19
+#: plugin.class.php:60
+msgid "Woo Estato Settings"
+msgstr ""
+
+#: templates/settings.php:7
+#: templates/subscriptions.php:7
+msgid "Install and activate WooCommerce to sell packages."
+msgstr ""
+
+#: templates/settings.php:22
+msgid "Rules"
+msgstr ""
+
+#: templates/settings.php:25
+msgid "Packages last"
+msgstr ""
+
+#: templates/settings.php:28
+msgid "Forever"
+msgstr ""
+
+#: templates/settings.php:29
+msgid "30 days"
+msgstr ""
+
+#: templates/settings.php:30
+msgid "365 days"
+msgstr ""
+
+#: templates/settings.php:32
+msgid "This applies to every package, also to packages that are already sold."
+msgstr ""
+
+#: templates/settings.php:36
+msgid "Listings without a package"
+msgstr ""
+
+#: templates/settings.php:39
+msgid "How many live listings an agent can have before buying. Leave it empty for no limit, or enter 0 to require a package."
+msgstr ""
+
+#: templates/settings.php:43
+msgid "Pricing page"
+msgstr ""
+
+#: templates/settings.php:45
+msgid "None"
+msgstr ""
+
+#. translators: %s: shortcode
+#: templates/settings.php:48
+msgid "The page with the pricing table: %s or the Elementor widget \"Package Pricing Table\". The Upgrade and See packages buttons link to it."
+msgstr ""
+
+#: templates/settings.php:52
+msgid "Page for logged out buyers"
+msgstr ""
+
+#: templates/settings.php:54
+msgid "WordPress login page"
+msgstr ""
+
+#: templates/settings.php:55
+msgid "A package needs an agent account. Choose your page with the agent registration or login form. The package stays in the cart."
+msgstr ""
+
+#: templates/settings.php:62
+msgid "Packages"
+msgstr ""
+
+#: templates/settings.php:64
+msgid "Create a WooCommerce product for each package first. The product gives the package its name and price."
+msgstr ""
+
+#: templates/settings.php:65
+msgid "Add a product"
+msgstr ""
+
+#: templates/settings.php:67
+msgid "The name and price come from the WooCommerce product. The order here is the order in the pricing table."
+msgstr ""
+
+#: templates/settings.php:74
+msgid "WooCommerce product"
+msgstr ""
+
+#: templates/settings.php:81
+#: templates/subscriptions.php:82
+msgid "Live listings"
+msgstr ""
+
+#: templates/settings.php:84
+msgid "Highlight"
+msgstr ""
+
+#: templates/settings.php:86
+msgid "Set this product to Virtual and Downloadable. Otherwise the agent gets the package only after you complete the order by hand."
+msgstr ""
+
+#: templates/settings.php:88
+msgid "Short description"
+msgstr ""
+
+#: templates/settings.php:91
+msgid "Features, one per line"
+msgstr ""
+
+#: templates/settings.php:96
+msgid "Move up"
+msgstr ""
+
+#: templates/settings.php:97
+msgid "Delete package"
+msgstr ""
+
+#: templates/settings.php:103
+msgid "Add package"
+msgstr ""
+
+#: templates/settings.php:106
+msgid "Save Changes"
+msgstr ""
+
+#: templates/package-panel.php:27
+msgid "No package yet"
+msgstr ""
+
+#: templates/package-panel.php:28
+msgid "You can publish listings without a package."
+msgstr ""
+
+#: templates/package-panel.php:28
+msgid "Choose a package to publish more listings."
+msgstr ""
+
+#: templates/package-panel.php:30
+msgid "Choose a package to publish your listings."
+msgstr ""
+
+#: templates/package-panel.php:34
+#: templates/subscriptions.php:105
+msgid "No end date"
+msgstr ""
+
+#. translators: %s: date
+#: templates/package-panel.php:37
+msgid "Ended %s"
+msgstr ""
+
+#. translators: 1: date, 2: days
+#: templates/package-panel.php:40
+msgid "Ends %1$s, %2$d day left"
+msgid_plural "Ends %1$s, %2$d days left"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/package-panel.php:46
+msgid "Your package has ended. Live listings stay up, but new and edited listings are saved as drafts until you renew."
+msgstr ""
+
+#: templates/package-panel.php:48
+msgid "All your listings are in use. Upgrade for more, or take a listing down to free a place."
+msgstr ""
+
+#: templates/package-panel.php:48
+msgid "All your listings are in use. Take a listing down to free a place."
+msgstr ""
+
+#: templates/package-panel.php:50
+msgid "Your package ends soon. Renew now and the new period is added to the days you have left."
+msgstr ""
+
+#. translators: %s: package name
+#: templates/package-panel.php:59
+msgid "%s is in your cart. Finish the checkout to start it."
+msgstr ""
+
+#. translators: %s: package name
+#: templates/package-panel.php:60
+msgid "Go to checkout"
+msgstr ""
+
+#. translators: %s: price
+#: templates/package-panel.php:72
+msgid "Renew for %s"
+msgstr ""
+
+#. translators: %s: price
+#: templates/package-panel.php:72
+msgid "Renew"
+msgstr ""
+
+#: templates/package-panel.php:75
+#: plugin.class.php:458
+#: plugin.class.php:480
+msgid "See packages"
+msgstr ""
+
+#: templates/package-panel.php:77
+msgid "Upgrade"
+msgstr ""
+
+#. translators: 1: live listings, 2: listings allowed
+#: templates/package-panel.php:88
+msgid "%1$d of %2$d listings live"
+msgstr ""
+
+#. translators: %d: listings left
+#: templates/package-panel.php:91
+msgid "%d left"
+msgstr ""
+
+#. translators: %d: listings left
+#: templates/package-panel.php:91
+msgid "None left"
+msgstr ""
+
+#: templates/subscriptions.php:6
+#: templates/subscriptions.php:57
+#: plugin.class.php:59
+msgid "Woo Estato Subscriptions"
+msgstr ""
+
+#: templates/subscriptions.php:14
+msgid "Active"
+msgstr ""
+
+#: templates/subscriptions.php:15
+msgid "Ended"
+msgstr ""
+
+#: templates/subscriptions.php:16
+msgid "No package"
+msgstr ""
+
+#: templates/subscriptions.php:51
+msgid "Package assigned."
+msgstr ""
+
+#: templates/subscriptions.php:52
+msgid "Package removed."
+msgstr ""
+
+#: templates/subscriptions.php:53
+msgid "Nothing was changed. Choose a package and try again."
+msgstr ""
+
+#: templates/subscriptions.php:63
+msgid "All"
+msgstr ""
+
+#: templates/subscriptions.php:72
+#: templates/subscriptions.php:74
+msgid "Search agents"
+msgstr ""
+
+#: templates/subscriptions.php:79
+msgid "Agent"
+msgstr ""
+
+#: templates/subscriptions.php:80
+#: plugin.class.php:152
+msgid "Package"
+msgstr ""
+
+#: templates/subscriptions.php:81
+msgid "Status"
+msgstr ""
+
+#: templates/subscriptions.php:83
+msgid "Bought"
+msgstr ""
+
+#: templates/subscriptions.php:84
+msgid "Ends"
+msgstr ""
+
+#: templates/subscriptions.php:85
+msgid "Change package"
+msgstr ""
+
+#: templates/subscriptions.php:89
+msgid "No agents found."
+msgstr ""
+
+#: templates/subscriptions.php:99
+msgid "no limit"
+msgstr ""
+
+#. translators: %d: days
+#: templates/subscriptions.php:110
+msgid "%d day left"
+msgid_plural "%d days left"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: agent
+#: templates/subscriptions.php:118
+msgid "Package for %s"
+msgstr ""
+
+#. translators: %s: agent
+#: templates/subscriptions.php:119
+msgid "Choose..."
+msgstr ""
+
+#. translators: %s: package
+#: templates/subscriptions.php:123
+msgid "Extend %s"
+msgstr ""
+
+#: templates/subscriptions.php:125
+msgid "Remove package"
+msgstr ""
+
+#: templates/subscriptions.php:127
+msgid "Apply"
+msgstr ""
+
+#: templates/display_details.php:9
+msgid "Your Package is : "
+msgstr ""
+
+#: templates/display_details.php:13
+msgid "Properties Allow : "
+msgstr ""
+
+#: templates/display_details.php:17
+msgid "Your Properties : "
+msgstr ""
+
+#: templates/display_details.php:21
+msgid "Purchased Date : "
+msgstr ""
+
+#. translators: %s: human-readable time difference
+#: templates/display_details.php:24
+msgctxt "%s = human-readable time difference"
+msgid "%s ago"
+msgstr ""
+
+#: templates/display_details.php:27
+msgid "Valid Till : "
+msgstr ""
+
+#: templates/display_details.php:28
+msgid "No expiry"
+msgstr ""
+
+#: templates/display_details.php:32
+msgid "No Package Purchased"
+msgstr ""
+
+#: templates/pricing-table.php:14
+msgid "Add packages in Real Estate Manager > Woo Estato Settings to show them here."
+msgstr ""
+
+#: templates/pricing-table.php:33
+#: templates/pricing-table.php:60
+msgid "Your package"
+msgstr ""
+
+#: templates/pricing-table.php:35
+msgid "Your package has ended"
+msgstr ""
+
+#. translators: %d: days
+#: templates/pricing-table.php:38
+msgid "Your package, %d day left"
+msgid_plural "Your package, %d days left"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: package name
+#: templates/pricing-table.php:42
+msgid "Renew %s"
+msgstr ""
+
+#. translators: %d: days
+#: templates/pricing-table.php:53
+msgid "for %d days"
+msgstr ""
+
+#. translators: %s: number of listings
+#: templates/pricing-table.php:58
+msgid "%s live listing"
+msgid_plural "%s live listings"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/pricing-table.php:77
+msgid "Renewing your package adds to the days you have left. A different package replaces it and starts right away."
+msgstr ""
+
+#. translators: %d: days
+#: templates/pricing-table.php:80
+msgid "One payment for %d days. Packages do not renew on their own."
+msgstr ""
+
+#: includes/elementor-widgets.php:16
+msgid "Package Pricing Table"
+msgstr ""
+
+#: includes/elementor-widgets.php:32
+msgid "Pricing Table"
+msgstr ""
+
+#: includes/elementor-widgets.php:35
+msgid "Add and edit packages in Real Estate Manager > Woo Estato Settings."
+msgstr ""
+
+#: includes/elementor-widgets.php:38
+msgid "Highlight Label"
+msgstr ""
+
+#: includes/elementor-widgets.php:40
+#: plugin.class.php:553
+msgid "Recommended"
+msgstr ""
+
+#: includes/elementor-widgets.php:43
+msgid "Button Text"
+msgstr ""
+
+#: includes/elementor-widgets.php:45
+#: plugin.class.php:554
+msgid "Choose %name%"
+msgstr ""
+
+#: includes/elementor-widgets.php:46
+msgid "Use %name% for the package name."
+msgstr ""
+
+#: includes/elementor-widgets.php:49
+msgid "Payment Note"
+msgstr ""
+
+#: includes/elementor-widgets.php:57
+msgid "Colors"
+msgstr ""
+
+#: includes/elementor-widgets.php:61
+msgid "Highlighted Package"
+msgstr ""
+
+#: includes/elementor-widgets.php:62
+msgid "Highlighted Package Text"
+msgstr ""
+
+#: includes/elementor-widgets.php:63
+msgid "Highlighted Button"
+msgstr ""
+
+#: includes/elementor-widgets.php:64
+msgid "Highlighted Button Text"
+msgstr ""
+
+#: includes/elementor-widgets.php:94
+#: includes/elementor-widgets.php:110
+msgid "My Package"
+msgstr ""
+
+#: includes/elementor-widgets.php:113
+msgid "Shows the package of the logged in agent. Visitors see nothing."
+msgstr ""
+
+#: plugin.class.php:51
+msgid "Saving..."
+msgstr ""
+
+#: plugin.class.php:52
+msgid "The settings were not saved. Reload the page and try again."
+msgstr ""
+
+#: plugin.class.php:53
+msgid "Remove the package from this agent?"
+msgstr ""
+
+#: plugin.class.php:229
+msgid "Settings Saved!"
+msgstr ""
+
+#: plugin.class.php:230
+msgid "Settings saved."
+msgstr ""
+
+#: plugin.class.php:275
+msgid "No package was given because this order has no customer account. You can assign the package on the Woo Estato Subscriptions page."
+msgstr ""
+
+#: plugin.class.php:441
+msgid "Your package has ended. This property will be saved as a draft. Renew your package to publish it."
+msgstr ""
+
+#: plugin.class.php:444
+msgid "You need a package to publish. This property will be saved as a draft."
+msgstr ""
+
+#. translators: 1: live listings, 2: listings allowed
+#: plugin.class.php:447
+msgid "You have %1$d of %2$d listings live. This property will be saved as a draft. Choose a larger package to publish it."
+msgstr ""
+
+#: plugin.class.php:539
+msgid "Free"
+msgstr ""

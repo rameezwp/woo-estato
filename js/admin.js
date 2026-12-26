@@ -1,46 +1,58 @@
 jQuery(document).ready(function($) {
-    $('.wcp-progress').hide();
+    var list = $('.we-packages');
 
-    $(".add-field").click(function(event) {
-        event.preventDefault();
-        var clone_this = $(this).closest('tr').clone(true);
-        clone_this.removeClass('first-element');
-        $(clone_this).appendTo('.table-woo-packages').hide().fadeIn('slow');
+    // Orders for products that are not virtual and downloadable need to be completed by hand.
+    function check(pkg) {
+        pkg.toggleClass('we-manual', pkg.find('.woo_product option:selected').data('auto') == 0);
+    }
+    list.find('.we-package').each(function() { check($(this)); });
+    list.on('change', '.woo_product', function() { check($(this).closest('.we-package')); });
+
+    $('.add-field').on('click', function() {
+        var pkg = $($('#we-new-package').prop('content')).find('.we-package').clone();
+        list.append(pkg);
+        check(pkg);
+        pkg.find('.woo_product').trigger('focus');
     });
 
-    $(".delete-field").click(function(event) {
-        event.preventDefault();
-        if ($(this).closest('tr').hasClass('first-element')) {
-            swal('Sorry!', 'You can not delete first package.', 'warning');
-        } else {
-            $(this).closest('tr').fadeOut(500, function() { $(this).remove(); });
-        }
+    list.on('click', '.delete-field', function() {
+        $(this).closest('.we-package').remove();
     });
 
-    $('#rem-woo-form').submit(function(event) {
-	    event.preventDefault();
-        $('.wcp-progress').show();
-        var packages = [];
-        $('.table-woo-packages').find('tr').each(function(index, el) {
-            if (!$(this).hasClass('rem-table-header')) {
-                var pkg = {
-                    count: $(this).find('.count').val(),
-                    woo_product_id: $(this).find('.woo_product').val(),
-                }
-                packages.push(pkg);
-            }
-        });
-        var data = {
+    list.on('click', '.we-up', function() {
+        var pkg = $(this).closest('.we-package');
+        pkg.prevAll('.we-package').first().before(pkg);
+        $(this).trigger('focus');
+    });
+
+    $('#rem-woo-form').on('submit', function(event) {
+        event.preventDefault();
+        var status = $('.we-status').removeClass('is-error').text(rem_woo_vars.saving);
+        var packages = list.children('.we-package').map(function() {
+            return {
+                count: $(this).find('.count').val(),
+                woo_product_id: $(this).find('.woo_product').val(),
+                description: $(this).find('.description-text').val(),
+                features: $(this).find('.features').val(),
+                highlight: $(this).find('.highlight').is(':checked') ? 'yes' : ''
+            };
+        }).get();
+        $.post(ajaxurl, {
             action: 'wcp_rem_save_woo_estato',
+            nonce: rem_woo_vars.nonce,
             subscription_type: $('#subscription_type').val(),
+            free_listings: $('#free_listings').val(),
+            pricing_page: $('#pricing_page').val(),
+            login_page: $('#login_page').val(),
             packages: packages
-        }
-        
-        $.post(ajaxurl, data, function(resp) {
-            $('.wcp-progress').hide();
-            swal(resp.title, resp.message, resp.status);
-        }, 'json');
-
+        }, null, 'json').done(function(resp) {
+            status.text(resp.message);
+        }).fail(function() {
+            status.addClass('is-error').text(rem_woo_vars.failed);
+        });
     });
 
+    $('.we-assign').on('submit', function() {
+        return $(this).find('select').val() !== 'remove' || window.confirm(rem_woo_vars.confirm_remove);
+    });
 });

@@ -1,0 +1,63 @@
+/* Woo Estato: pricing table, package panel and limit message. Colors come from the --we-* variables. */
+.we-pricing,.we-panel,.we-notice{--we-line:#dce1e0;--we-muted:#56615f;--we-warn:#fbede6;--we-warn-text:#6b2509;box-sizing:border-box}
+.we-pricing *,.we-panel *,.we-notice *{box-sizing:border-box}
+.we-pricing ul,.we-pricing li{margin:0;padding:0;list-style:none}
+.we-pricing p,.we-panel p,.we-notice p{margin:0;padding:0}
+:is(.we-pricing,.we-panel,.we-notice) .we-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 24px;border:1px solid var(--we-btn);border-radius:6px;background:var(--we-btn);color:var(--we-btn-text);font-weight:700;line-height:1.4;text-align:center;text-decoration:none;transition:filter .15s}
+:is(.we-pricing,.we-panel,.we-notice) .we-btn:is(:hover,:focus){color:var(--we-btn-text);text-decoration:none;filter:brightness(.88)}
+:is(.we-pricing,.we-panel,.we-notice) .we-btn:focus-visible{outline:3px solid var(--we-btn);outline-offset:2px}
+.we-panel .we-btn.we-second,.we-panel .we-btn.we-second:is(:hover,:focus){background:transparent;color:inherit;border-color:currentColor}
+
+/* Pricing table */
+.we-plans{display:grid;grid-template-columns:repeat(var(--we-cols,3),minmax(0,1fr));margin:14px 0 0!important;border:1px solid var(--we-line);border-radius:8px;background:#fff}
+.we-plans-1{--we-cols:1;max-width:420px}.we-plans-2{--we-cols:2}.we-plans-3{--we-cols:3}.we-plans-4{--we-cols:4}
+.we-pricing .we-plan{position:relative;display:flex;flex-direction:column;padding:24px 28px 32px}
+.we-plan+.we-plan{border-left:1px solid var(--we-line)}
+.we-label{min-height:24px;font-size:14px;line-height:24px;font-weight:700}
+.we-plan .we-name{margin:0;font-size:22px;line-height:1.35;font-weight:700;color:inherit}
+.we-pricing .we-desc{margin-top:4px;min-height:3em;line-height:1.5;color:var(--we-muted)}
+.we-pricing .we-price{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;margin-top:16px}
+.we-amount{font-size:42px;line-height:1.15;font-weight:700;letter-spacing:-.02em}
+.we-amount del{margin-right:6px;font-size:.5em;font-weight:400;opacity:.7}.we-amount ins{text-decoration:none;background:none;color:inherit}
+.we-period{font-size:15px;color:var(--we-muted)}
+.we-pricing .we-count{margin:14px 0 22px}
+.we-pricing .we-plan .we-btn{width:100%}
+.we-pricing .we-plan:not(.we-highlight) .we-btn,.we-pricing .we-plan:not(.we-highlight) .we-btn:is(:hover,:focus){background:transparent;color:inherit}
+.we-pricing .we-plan .we-owned{border-style:dashed;font-weight:600}
+.we-pricing .we-features{display:grid;gap:10px;margin-top:22px;font-size:15px;line-height:1.45}
+.we-pricing .we-features li{position:relative;padding-left:28px}
+.we-features li::before{content:"";position:absolute;left:3px;top:.2em;width:6px;height:11px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(42deg)}
+.we-pricing .we-highlight{margin:-13px -1px;padding-top:37px;padding-bottom:45px;border:0;border-radius:8px;background:var(--we-main);color:var(--we-on-main);z-index:1}
+.we-pricing .we-highlight+.we-plan{border-left:0}
+.we-pricing .we-highlight :is(.we-desc,.we-period){color:inherit;opacity:.85}
+.we-pricing .we-highlight .we-btn,.we-pricing .we-highlight .we-btn:is(:hover,:focus){border-color:var(--we-hi-btn);background:var(--we-hi-btn);color:var(--we-hi-btn-text)}
+.we-pricing .we-note{margin-top:28px;font-size:15px;color:var(--we-muted)}
+
+/* Package panel */
+.we-panel{display:grid;gap:20px;padding:28px;border:1px solid var(--we-line);border-radius:8px;background:#fff}
+.we-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:16px 32px}
+.we-panel .we-title{margin:0;font-size:24px;line-height:1.35;font-weight:700}
+.we-panel .we-sub{margin-top:4px;color:var(--we-muted)}
+.we-actions{display:flex;flex-wrap:wrap;gap:12px}
+.we-panel .we-message{padding:12px 16px;border-radius:6px;background:var(--we-warn);color:var(--we-warn-text)}
+.we-usage p{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px}.we-usage b{font-size:18px;font-weight:700}.we-usage span{color:var(--we-muted)}
+.we-bar{height:10px;margin-top:10px;border-radius:5px;background:#e6eae9;overflow:hidden}
+.we-bar i{display:block;height:100%;background:var(--we-main)}
+.we-full .we-bar i{background:var(--we-full,#c2410c)}
+
+/* Limit message */
+.we-notice{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;margin:0 0 20px;padding:18px 22px;border-radius:8px;background:var(--we-warn);color:var(--we-warn-text)}
+.we-notice p{flex:1 1 280px}.we-panel .we-notice{margin:0}
+
+@media (max-width:900px){
+	.we-plans{grid-template-columns:minmax(0,1fr)}
+	.we-plan+.we-plan{border-left:0;border-top:1px solid var(--we-line)}
+	.we-pricing .we-highlight{margin:0 -1px;padding-top:24px;padding-bottom:32px}
+	.we-pricing .we-desc{min-height:0}
+	.we-label:empty{display:none}
+}
+@media (max-width:600px){
+	.we-panel{padding:20px}.we-pricing .we-plan{padding-left:20px;padding-right:20px}
+	.we-actions,.we-actions .we-btn,.we-notice .we-btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){.we-btn{transition:none}}
